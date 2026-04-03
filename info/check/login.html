@@ -1,0 +1,81 @@
+<html>
+<head>
+<script>
+function check(){
+	var x1=document.getElementById('name').value;
+	var x2=document.getElementById('father').value;
+	var x3=document.getElementById('level').value;
+	var x4=document.getElementById('email').value;
+	var x5=document.getElementById('contact').value;
+	
+	if(x1=='')
+	{
+		alert("Please Write your name.");
+		document.getElementById('name').focus();
+		return false;
+	}
+	else if(x2=='')
+	{
+		alert("Please Write your Father / Gardian's name.");
+		document.getElementById('father').focus();
+		return false;
+	}
+	else if(x3=='')
+	{
+		alert("Please choose your level of examination");
+		document.getElementById('level').focus();
+		return false;
+	}
+	else if(x4=='')
+	{
+		alert("Please write your working Email address");
+		document.getElementById('email').focus();
+		return false;
+	}
+	else if(x5=='')
+	{
+		alert("Please Write your working contact number");
+		document.getElementById('contact').focus();
+		return false;
+	}
+	else if(isNaN(x5))
+	{
+		alert("Contact number can't be alphabets. Please Write your working contact number.");
+		document.getElementById('contact').focus();
+		return false;
+	}
+}
+</script>
+</head>
+<body style="background-color:#ADD8E6">
+<center>
+<td><img src="1.jpg"></td>
+<marquee behavior="alternate" scrollamount="3" class="style2 style5">
+ <strong>After submitting kindly check your below mentioned email-id for further registration.</strong> </marquee> 
+<h1> Pre - Registration Form</h1>
+<hr/>
+<form action="activation_email.php" method="post">
+<table>
+	<tr>
+		<td>Name:</td><td><input type="text" style="width:300px; height:30px;" id="name" name="name"></td>
+	</tr>
+	<tr>
+		<td>Father's / Gardian Name:</td><td><input type="text" style="width:300px; height:30px;" id="father" name="father"></td> 
+	</tr>
+	<tr>
+		<td>Level:</td><td><select style="width:300px; height:30px;" id="level" name="level"><option>Choose your level</option><option value="1">Level 1</option><option value="2">Level 2</option><option value="3">Level 3</option></select></td> 
+	<tr/>
+	<tr>
+		<td>Email Address:</td><td><input type="text" style="width:300px; height:30px;" id="email" name="email"></td> 
+	</tr> 
+	<tr>
+		<td>Contact Number:</td><td><input type="text" style="width:300px; height:30px;" id="contact" name="contact"></td> 
+	</tr>
+	<tr>
+		<td>&nbsp;</td><td><button type="submit" style="width:150px; height:30px; margin-top:10px;" onclick="return check();">SUBMIT</button></td> 
+	</tr>
+</table>
+</form>
+</center>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+/* Main container */
+.tab-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* Trapezium Tabs */
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(90deg, #0077ff, #00c2ff);
+  padding-top: 20px;
+  clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 15px 0;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  clip-path: polygon(10% 0, 90% 0, 100% 100%, 0% 100%);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Active tab style */
+.tab-btn.active {
+  background: #ffffff;
+  color: #0077ff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transform: translateY(3px);
+}
+
+/* Hover effect */
+.tab-btn:not(.active):hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Tab content */
+.tab-content {
+  display: none;
+  padding: 30px 20px 40px;
+  animation: fadeIn 0.4s ease;
+  background: linear-gradient(180deg, #f9fbff, #eaf3ff);
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.tab-content h2 {
+  text-align: center;
+  color: #0077ff;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Tournament grid and cards */
+.tournament-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.tournament-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.tournament-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0,119,255,0.1) 0%, transparent 70%);
+  transform: rotate(25deg);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.tournament-card:hover::before {
+  opacity: 1;
+}
+
+.tournament-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,119,255,0.25);
+}
+
+.tournament-card h3 {
+  color: #0077ff;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.tournament-card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .tab-btn {
+    font-size: 0.95rem;
+    clip-path: polygon(8% 0, 92% 0, 100% 100%, 0% 100%);
+  }
+}
+
+
+
+</style>
+<body>
+    <div class="tab-container">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="intra">🏆 Intra Department</button>
+          <button class="tab-btn" data-tab="pggc">🎓 PGGC</button>
+        </div>
+      
+        <div class="tab-content active" id="intra">
+          <h2>Intra Department Tournaments</h2>
+          <div class="tournament-grid">
+            <div class="tournament-card">
+              <h3>Chess Championship</h3>
+              <p>Battle of minds — think fast, play smart.</p>
+            </div>
+            <div class="tournament-card">
+              <h3>Football League</h3>
+              <p>Where passion meets teamwork on the field.</p>
+            </div>
+            <div class="tournament-card">
+              <h3>Badminton Cup</h3>
+              <p>Smash your limits and rise to victory.</p>
+            </div>
+            <div class="tournament-card">
+              <h3>Table Tennis Showdown</h3>
+              <p>Fast rallies, sharper reflexes — total focus.</p>
+            </div>
+          </div>
+        </div>
+      
+        <div class="tab-content" id="pggc">
+          <h2>PGGC Tournaments</h2>
+          <div class="tournament-grid">
+            <div class="tournament-card">
+              <h3>Inter-College Football</h3>
+              <p>Top colleges face off in a thrilling showdown!</p>
+            </div>
+            <div class="tournament-card">
+              <h3>Cricket League</h3>
+              <p>Big hits, bold plays — where legends are made.</p>
+            </div>
+            <div class="tournament-card">
+              <h3>Volleyball Championship</h3>
+              <p>Jump high, spike harder, win together!</p>
+            </div>
+            <div class="tournament-card">
+              <h3>Athletics Meet</h3>
+              <p>Speed. Strength. Spirit. Excellence in motion.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      
+      <script>
+       document.addEventListener("DOMContentLoaded", () => {
+  const buttons = document.querySelectorAll(".tab-btn");
+  const contents = document.querySelectorAll(".tab-content");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      buttons.forEach(b => b.classList.remove("active"));
+      contents.forEach(c => c.classList.remove("active"));
+      
+      btn.classList.add("active");
+      const tabId = btn.getAttribute("data-tab");
+      document.getElementById(tabId).classList.add("active");
+    });
+  });
+});
+
+      </script>
+      
+</body>
+</html>

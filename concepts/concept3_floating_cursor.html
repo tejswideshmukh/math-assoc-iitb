@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Concept 3: Floating Cursor Reveal</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <style>
+        body { background: #0a0a0a; color: #fff; font-family: 'Open Sans', sans-serif; padding: 100px 20px; overflow-x: hidden; }
+        .header { text-align: center; margin-bottom: 80px; }
+        .header h1 { color: #fff; letter-spacing: 2px; font-weight: 300; }
+        .list { max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; }
+        .row-item { 
+            display: flex; justify-content: space-between; align-items: baseline; padding: 30px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1); cursor: pointer; transition: color 0.3s, padding 0.3s;
+            position: relative; z-index: 2;
+        }
+        .row-item:hover { color: #c9a84c; padding: 30px 20px; }
+        .name { font-size: 36px; font-weight: 700; letter-spacing: -1px; }
+        .role { font-size: 16px; color: #666; text-transform: uppercase; letter-spacing: 2px; }
+        .row-item:hover .role { color: #c9a84c; }
+        
+        #floating-img {
+            position: fixed; top: 0; left: 0; width: 300px; height: 400px;
+            object-fit: cover; object-position: center top; pointer-events: none;
+            opacity: 0; transform: translate(-50%, -50%) scale(0.8);
+            transition: opacity 0.4s ease, transform 0.4s ease; z-index: 1;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6); filter: grayscale(20%);
+        }
+        #floating-img.visible { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    </style>
+</head>
+<body>
+    <img id="floating-img" src="">
+    <div class="header">
+        <h1>Concept 3: Floating Cursor Reveal</h1>
+        <p>Move your mouse over the names to reveal the portraits.</p>
+    </div>
+    <div class="list">
+
+        <div class="row-item" data-img="../photos/Ujjwal Kumar.JPG">
+            <div class="name">Ujjwal Kumar Mishra</div>
+            <div class="role">General Secretary</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/vishnu.jpeg">
+            <div class="name">Vishnu Ravi</div>
+            <div class="role">Undergraduate Representative</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/pritam.jpg">
+            <div class="name">Pritam Naskar</div>
+            <div class="role">Cultural Secretary</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Santanu Biswas.jpg">
+            <div class="name">Santanu Biswas</div>
+            <div class="role">Sports Secretary</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/atreyee.jpg">
+            <div class="name">Atreyee Roy</div>
+            <div class="role">Web and Design Secretary</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Sahana Jahagirdar.jpeg">
+            <div class="name">Sahana Jahagirdar</div>
+            <div class="role">Chief Editor / CR (3rd Year BS Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/ADITYA KHAMBETE.jpg">
+            <div class="name">Aditya Khambete</div>
+            <div class="role">Assistant Treasurer</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/nilabha.jpeg">
+            <div class="name">Nilabha Saha</div>
+            <div class="role">Editor</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/atharv.jpeg">
+            <div class="name">Atharv Manoj Koltharkar</div>
+            <div class="role">Department Coordinator (MSc Statistics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/sumit.png">
+            <div class="name">Suman Mistry</div>
+            <div class="role">Dept. Placement Coordinator (MSc Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Sarthak Game.jpg">
+            <div class="name">Sarthak Balasaheb Game</div>
+            <div class="role">Dept. Placement Coordinator (MSc Statistics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/dhairya.jpeg">
+            <div class="name">Dhairya Kantawala</div>
+            <div class="role">UG Research Coordinator</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/vamshi dhanavath.png">
+            <div class="name">Vamshi Dhanavath</div>
+            <div class="role">DPC / CR (4th Year BS Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Surajit Pal.jpg">
+            <div class="name">Surajit Pal</div>
+            <div class="role">Research Scholar Representative</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Rakshit Rane.jpeg">
+            <div class="name">Rakshit Rane</div>
+            <div class="role">Class Representative (3rd Year BS Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Hrishika Agrawal.jpeg">
+            <div class="name">Hrishika Agrawal</div>
+            <div class="role">Class Representative (2nd Year BS Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Divyansh Chaudhary.jpg">
+            <div class="name">Divyansh Chaudhury</div>
+            <div class="role">Class Representative (2nd Year BS Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Shivani Singh.jpg">
+            <div class="name">Shivani Singh</div>
+            <div class="role">Class Representative (2nd Year MSc Statistics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Sachin Dimri.jpg">
+            <div class="name">Sachin Dimri</div>
+            <div class="role">Class Representative (2nd Year MSc Statistics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/ALEENA CHINNU RAJAN.jpg">
+            <div class="name">Aleena Chinnu Rajan</div>
+            <div class="role">Class Representative (1st Year MSc Statistics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Sujal Sahu.jpg">
+            <div class="name">Sujal Sahu</div>
+            <div class="role">Class Representative (1st Year MSc Statistics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Rishu Mishra.jpg">
+            <div class="name">Rishu Mishra</div>
+            <div class="role">Class Representative (2nd Year MSc Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/Gurpreet Singh.jpg">
+            <div class="name">Gurpreet Singh</div>
+            <div class="role">Class Representative (2nd Year MSc Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/hsrish.jpeg">
+            <div class="name">Harish Kumar</div>
+            <div class="role">Class Representative (1st Year MSc Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/akshat.jpeg">
+            <div class="name">Akshatkumar Pradipkumar Modi</div>
+            <div class="role">Class Representative (1st Year MSc Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/annesha.jpeg">
+            <div class="name">Annesha Das</div>
+            <div class="role">AURAA (Mathematics)</div>
+        </div>
+    
+        <div class="row-item" data-img="../photos/dipu.png">
+            <div class="name">Deepsikha Sarda</div>
+            <div class="role">AURAA (Statistics)</div>
+        </div>
+    
+    </div>
+    <script>
+        const floatingImg = document.getElementById('floating-img');
+        let mouseX = window.innerWidth / 2, mouseY = window.innerHeight / 2;
+        let imgX = mouseX, imgY = mouseY;
+        
+        document.addEventListener('mousemove', e => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+        
+        function animate() {
+            imgX += (mouseX - imgX) * 0.1;
+            imgY += (mouseY - imgY) * 0.1;
+            floatingImg.style.left = imgX + 'px';
+            floatingImg.style.top = imgY + 'px';
+            requestAnimationFrame(animate);
+        }
+        animate();
+        
+        document.querySelectorAll('.row-item').forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                floatingImg.src = row.getAttribute('data-img');
+                floatingImg.classList.add('visible');
+            });
+            row.addEventListener('mouseleave', () => {
+                floatingImg.classList.remove('visible');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Concept 2: Full-Bleed Editorial</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/font-awesome.min.css">
+    <style>
+        body { background: #050505; color: #fff; font-family: 'Open Sans', sans-serif; padding: 60px 20px; }
+        .header { text-align: center; margin-bottom: 60px; }
+        .header h1 { color: #fff; letter-spacing: 2px; font-weight: 300; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; max-width: 1400px; margin: 0 auto; }
+        .card { 
+            position: relative; aspect-ratio: 3/4; border-radius: 0px; overflow: hidden;
+            cursor: pointer; background: #111;
+        }
+        .card img {
+            width: 100%; height: 100%; object-fit: cover; object-position: center top; 
+            transition: transform 0.7s cubic-bezier(0.23, 1, 0.32, 1), filter 0.7s;
+            filter: grayscale(20%) brightness(0.8);
+        }
+        .card:hover img { transform: scale(1.08); filter: grayscale(0%) brightness(1); }
+        .overlay {
+            position: absolute; bottom: 0; left: 0; width: 100%; padding: 40px 20px 20px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.95) 80%);
+            transform: translateY(100%); transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .card:hover .overlay { transform: translateY(0); }
+        h3 { margin: 0 0 5px 0; font-size: 22px; font-weight: 600; }
+        p.role { margin: 0 0 15px 0; font-size: 12px; color: #c9a84c; text-transform: uppercase; letter-spacing: 1px; }
+        ul { list-style: none; padding: 0; margin: 0; font-size: 13px; color: #ddd; }
+        ul li { margin-bottom: 5px; }
+        ul li i { color: #c9a84c; margin-right: 8px; }
+        a { color: #ddd; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Concept 2: Full-Bleed Editorial</h1>
+        <p>Hover over the portraits to reveal the information panel.</p>
+    </div>
+    <div class="grid">
+
+        <div class="card">
+            <img src="../photos/Ujjwal Kumar.JPG">
+            <div class="overlay">
+                <h3>Ujjwal Kumar Mishra</h3>
+                <p class="role">General Secretary</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0240@iitb.ac.in">24n0240@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 6397445241</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/vishnu.jpeg">
+            <div class="overlay">
+                <h3>Vishnu Ravi</h3>
+                <p class="role">Undergraduate Representative</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:22b3314@iitb.ac.in">22b3314@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9360316589</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/pritam.jpg">
+            <div class="overlay">
+                <h3>Pritam Naskar</h3>
+                <p class="role">Cultural Secretary</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0071@iitb.ac.in">24n0071@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9330322461</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Santanu Biswas.jpg">
+            <div class="overlay">
+                <h3>Santanu Biswas</h3>
+                <p class="role">Sports Secretary</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0072@iitb.ac.in">24n0072@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9330283646</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/atreyee.jpg">
+            <div class="overlay">
+                <h3>Atreyee Roy</h3>
+                <p class="role">Web and Design Secretary</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0069@iitb.ac.in">24n0069@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 8697259488</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Sahana Jahagirdar.jpeg">
+            <div class="overlay">
+                <h3>Sahana Jahagirdar</h3>
+                <p class="role">Chief Editor / CR (3rd Year BS Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:23b3311@iitb.ac.in">23b3311@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 7540099435</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/ADITYA KHAMBETE.jpg">
+            <div class="overlay">
+                <h3>Aditya Khambete</h3>
+                <p class="role">Assistant Treasurer</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:23b3315@iitb.ac.in">23b3315@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9399434359</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/nilabha.jpeg">
+            <div class="overlay">
+                <h3>Nilabha Saha</h3>
+                <p class="role">Editor</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:210260037@iitb.ac.in">210260037@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/atharv.jpeg">
+            <div class="overlay">
+                <h3>Atharv Manoj Koltharkar</h3>
+                <p class="role">Department Coordinator (MSc Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0043@iitb.ac.in">24n0043@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 8530543340</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/sumit.png">
+            <div class="overlay">
+                <h3>Suman Mistry</h3>
+                <p class="role">Dept. Placement Coordinator (MSc Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0262@iitb.ac.in">24n0262@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9339751285</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Sarthak Game.jpg">
+            <div class="overlay">
+                <h3>Sarthak Balasaheb Game</h3>
+                <p class="role">Dept. Placement Coordinator (MSc Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0047@iitb.ac.in">24n0047@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9834805410</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/dhairya.jpeg">
+            <div class="overlay">
+                <h3>Dhairya Kantawala</h3>
+                <p class="role">UG Research Coordinator</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:23b3321@iitb.ac.in">23b3321@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 9510062695</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/vamshi dhanavath.png">
+            <div class="overlay">
+                <h3>Vamshi Dhanavath</h3>
+                <p class="role">DPC / CR (4th Year BS Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:22b3322@iitb.ac.in">22b3322@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Surajit Pal.jpg">
+            <div class="overlay">
+                <h3>Surajit Pal</h3>
+                <p class="role">Research Scholar Representative</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:23d0786@iitb.ac.in">23d0786@iitb.ac.in</a></li>
+						<li><i class="fa fa-phone"></i> +91 7797551310</li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Rakshit Rane.jpeg">
+            <div class="overlay">
+                <h3>Rakshit Rane</h3>
+                <p class="role">Class Representative (3rd Year BS Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:23b3312@iitb.ac.in">23b3312@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Hrishika Agrawal.jpeg">
+            <div class="overlay">
+                <h3>Hrishika Agrawal</h3>
+                <p class="role">Class Representative (2nd Year BS Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24b3303@iitb.ac.in">24b3303@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Divyansh Chaudhary.jpg">
+            <div class="overlay">
+                <h3>Divyansh Chaudhury</h3>
+                <p class="role">Class Representative (2nd Year BS Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24b3301@iitb.ac.in">24b3301@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Shivani Singh.jpg">
+            <div class="overlay">
+                <h3>Shivani Singh</h3>
+                <p class="role">Class Representative (2nd Year MSc Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0059@iitb.ac.in">24n0059@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Sachin Dimri.jpg">
+            <div class="overlay">
+                <h3>Sachin Dimri</h3>
+                <p class="role">Class Representative (2nd Year MSc Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0083@iitb.ac.in">24n0083@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/ALEENA CHINNU RAJAN.jpg">
+            <div class="overlay">
+                <h3>Aleena Chinnu Rajan</h3>
+                <p class="role">Class Representative (1st Year MSc Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:25n0059@iitb.ac.in">25n0059@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Sujal Sahu.jpg">
+            <div class="overlay">
+                <h3>Sujal Sahu</h3>
+                <p class="role">Class Representative (1st Year MSc Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:25n0070@iitb.ac.in">25n0070@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Rishu Mishra.jpg">
+            <div class="overlay">
+                <h3>Rishu Mishra</h3>
+                <p class="role">Class Representative (2nd Year MSc Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0250@iitb.ac.in">24n0250@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/Gurpreet Singh.jpg">
+            <div class="overlay">
+                <h3>Gurpreet Singh</h3>
+                <p class="role">Class Representative (2nd Year MSc Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0268@iitb.ac.in">24n0268@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/hsrish.jpeg">
+            <div class="overlay">
+                <h3>Harish Kumar</h3>
+                <p class="role">Class Representative (1st Year MSc Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:25n0250@iitb.ac.in">25n0250@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/akshat.jpeg">
+            <div class="overlay">
+                <h3>Akshatkumar Pradipkumar Modi</h3>
+                <p class="role">Class Representative (1st Year MSc Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:25n0238@iitb.ac.in">25n0238@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/annesha.jpeg">
+            <div class="overlay">
+                <h3>Annesha Das</h3>
+                <p class="role">AURAA (Mathematics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0256@iitb.ac.in">24n0256@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+        <div class="card">
+            <img src="../photos/dipu.png">
+            <div class="overlay">
+                <h3>Deepsikha Sarda</h3>
+                <p class="role">AURAA (Statistics)</p>
+                <ul><li><i class="fa fa-envelope"></i> <a href="mailto:24n0068@iitb.ac.in">24n0068@iitb.ac.in</a></li></ul>
+            </div>
+        </div>
+    
+    </div>
+</body>
+</html>

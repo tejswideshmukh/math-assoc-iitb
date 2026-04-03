@@ -1,0 +1,16 @@
+# Large media folders
+portifolio/
+sports/
+0ld images/
+Batch_pics/
+.vs/
+
+# Large files
+*.mp4
+*.swp
+Mathematics Department Handbook 2025-26.pdf
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
